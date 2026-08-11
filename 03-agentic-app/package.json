@@ -19,13 +19,13 @@
     "@types/express": "^5.0.3",
     "@types/node": "^24.0.12",
     "concurrently": "^9.2.0",
-    "mastra": "^0.17.0",
+    "mastra": "^1.23.0",
     "tsx": "^4.20.3",
     "typescript": "^5.8.3"
   },
   "dependencies": {
-    "@mastra/core": "^0.21.1",
-    "@mastra/mcp": "^0.13.5",
+    "@mastra/core": "^1.57.0",
+    "@mastra/mcp": "^1.15.1",
     "express": "^5.1.0",
     "zod": "^4.1.12"
   }
